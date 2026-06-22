@@ -1,1 +1,1 @@
-# Datamain2
+Deep learning project on face mask detection
